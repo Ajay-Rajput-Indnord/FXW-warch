@@ -1,0 +1,1 @@
+"""FX Rate Watch API."""
